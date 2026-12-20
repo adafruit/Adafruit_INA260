@@ -63,7 +63,7 @@ typedef enum _conversion_time {
   INA260_TIME_1_1_ms,   ///< Measurement time: 1.1ms (Default)
   INA260_TIME_2_116_ms, ///< Measurement time: 2.116ms
   INA260_TIME_4_156_ms, ///< Measurement time: 4.156ms
-  INA260_TIME_8_244_ms, ///< Measurement time: 8.224ms
+  INA260_TIME_8_244_ms, ///< Measurement time: 8.244ms
 } INA260_ConversionTime;
 
 /**
@@ -103,8 +103,8 @@ typedef enum _alert_type {
  * Allowed values for setAlertPolarity.
  */
 typedef enum _alert_polarity {
-  INA260_ALERT_POLARITY_NORMAL = 0x0, ///< Active high open-collector (Default)
-  INA260_ALERT_POLARITY_INVERTED = 0x1, ///< Active low open-collector
+  INA260_ALERT_POLARITY_NORMAL = 0x0,   ///< Active low open-collector (Default)
+  INA260_ALERT_POLARITY_INVERTED = 0x1, ///< Active high open-collector
 } INA260_AlertPolarity;
 
 /**
